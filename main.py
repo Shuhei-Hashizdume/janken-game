@@ -23,9 +23,9 @@ print(f"コンピューター：{hands[computer_hand]}")
 if user_hand == computer_hand:
     print("あいこです！！")
 elif (
-    user_hand == 0 and computer_hand == 1 
-    or user_hand == 1 and computer_hand == 2 
-    or user_hand == 2 and computer_hand == 0 ):
+    (user_hand == 0 and computer_hand == 1) 
+    or (user_hand == 1 and computer_hand == 2 )
+    or (user_hand == 2 and computer_hand == 0 )):
     print("あなたの勝ちです！")
 else:
     print("あなたの負けです！")    
