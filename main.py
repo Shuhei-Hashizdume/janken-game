@@ -4,7 +4,16 @@ hands = ["グー","チョキ","パー"]
 
 
 print("じゃんけんゲームを開始します！")
-user_hand = int(input("あなたの手を入力してください。[0：グー,1：チョキ,2：パー]"))
+
+while True:
+    try:
+        user_hand = int(input("あなたの手を入力してください。[0：グー,1：チョキ,2：パー]"))
+        break
+    except ValueError:
+        print("数字を入力して下さい")
+        continue
+        
+
 computer_hand = random.randint(0,2)
 
 print("あなた："+hands[user_hand])
